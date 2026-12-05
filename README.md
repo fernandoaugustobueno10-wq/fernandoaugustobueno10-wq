@@ -192,13 +192,31 @@ Projeto acadêmico desenvolvido para simular uma central de despacho e gerenciam
 
 Projeto de construção de um ambiente analítico para uma empresa fictícia do setor varejista.
 
-- Modelagem dimensional de dados.
+- Integração de dados de origem SQL Server para um Data Warehouse PostgreSQL.
+- Modelagem dimensional com tabelas fato e dimensões.
 - Construção de processos ETL.
 - Desenvolvimento de consultas gerenciais.
-- Organização de tabelas fato e dimensões.
 - Aplicação de operações OLAP, incluindo CUBE e ROLLUP.
+- Análise de vendas, produtos, clientes e indicadores de desempenho.
 
-**Tecnologias:** SQL Server, PostgreSQL e SQL.
+**Tecnologias:** SQL Server, PostgreSQL, SQL, ETL e Data Warehouse.
+
+[🔗 Acessar repositório](https://github.com/fernandoaugustobueno10-wq/dw-varejo-etl)
+
+### 🗄️ Big Data — Benchmark Cassandra vs. PostgreSQL
+
+Projeto acadêmico voltado à comparação experimental entre bancos de dados relacionais e NoSQL, utilizando dados de voos e diferentes cenários de consulta e concorrência.
+
+- Modelagem e armazenamento de dados no PostgreSQL e Apache Cassandra.
+- Desenvolvimento de consultas para comparação de desempenho.
+- Execução de benchmarks com diferentes cargas de trabalho.
+- Coleta de tempos de execução e resultados experimentais.
+- Análise das diferenças entre modelos relacionais e NoSQL.
+- Discussão sobre os cenários em que cada tecnologia apresenta vantagens e limitações.
+
+**Tecnologias:** Apache Cassandra, PostgreSQL, Python, SQL, CQL e Big Data.
+
+[🔗 Acessar repositório](https://github.com/fernandoaugustobueno10-wq/benchmark-cassandra-vs-postgresql)
 
 ### 📚 Sistema de Biblioteca
 
