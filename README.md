@@ -197,6 +197,19 @@ Projeto de construção de um ambiente analítico para uma empresa fictícia do 
 
 ### 📊 Benchmark Cassandra vs. PostgreSQL
 
+Projeto acadêmico de Big Data desenvolvido para comparar o desempenho de dois sistemas de gerenciamento de bancos de dados, PostgreSQL (relacional) e Apache Cassandra (NoSQL), utilizando dados de voos e diferentes cenários de consulta.
+
+- Modelagem e armazenamento de dados de voos em PostgreSQL e Cassandra.
+- Desenvolvimento de scripts Python para execução de benchmarks.
+- Comparação do desempenho de consultas e operações nos dois bancos.
+- Realização de testes de concorrência e análise dos tempos de execução.
+- Coleta e organização dos resultados para avaliação comparativa.
+- Análise das diferenças entre os modelos relacional e NoSQL.
+- Identificação das vantagens, limitações e cenários de utilização de cada tecnologia.
+- Interpretação dos resultados reais, considerando os casos em que o PostgreSQL apresentou melhor desempenho.
+
+**Tecnologias:** Python, PostgreSQL, Apache Cassandra, SQL e CQL.
+
 [🔗 Acessar repositório](https://github.com/fernandoaugustobueno10-wq/benchmark-cassandra-vs-postgresql)
 
 ### 📚 Sistema de Biblioteca
