@@ -193,6 +193,12 @@ Projeto de construção de um ambiente analítico para uma empresa fictícia do 
 
 **Tecnologias:** SQL Server, PostgreSQL e SQL.
 
+[🔗 Acessar repositório](https://github.com/fernandoaugustobueno10-wq/dw-varejo-etl)
+
+### 📊 Benchmark Cassandra vs. PostgreSQL
+
+[🔗 Acessar repositório](https://github.com/fernandoaugustobueno10-wq/benchmark-cassandra-vs-postgresql)
+
 ### 📚 Sistema de Biblioteca
 
 Aplicação para gerenciamento de informações de uma biblioteca, utilizando conceitos de desenvolvimento backend e persistência de dados.
